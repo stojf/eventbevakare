@@ -22,6 +22,7 @@ Efter inspektion av de 4 primära källorna visade det sig att samtliga leverera
 | **Utrikespolitiska institutet (UI)** | Försvar | `scrapers/ui.py` | SSR-HTML + detaljsida för exakt plats och registreringskrav |
 | **Folk och Försvar** | Försvar | `scrapers/folkochforsvar.py` | WordPress SSR-HTML + detaljsida för verkligt eventdatum, tid och plats |
 | **AOS Stockholm** | Försvar | `scrapers/aos.py` | Wix SSR `wix-warmup-data` JSON med exakta tider, plats och extern/intern anmälningslänk |
+| **YATA / Svenska Atlantkommittén** | Försvar | `scrapers/yata.py` | WordPress SSR-HTML (`atlantkommitten.se/evenemang/`) + detaljsida för YATA Sweden / SUA & Atlantkommittén |
 
 ## Kom igång lokalt
 

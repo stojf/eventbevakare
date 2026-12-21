@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T09:00:29.647370Z",
+  "last_updated": "2026-12-21T12:32:24.276341Z",
   "events": [
     {
       "id": "ecab7cd608cdaea0",
@@ -557,6 +557,21 @@
       "source": "kthfs"
     },
     {
+      "id": "9b4a7694db0c147d",
+      "title": "National Swedish Policygames 2026",
+      "organizer": "YATA / Atlantkommittén",
+      "category": "Försvar",
+      "date": "2026-01-22",
+      "start_time": null,
+      "end_time": null,
+      "time_slot": "Övrigt",
+      "location": "Digitalt",
+      "access_note": "Öppet för alla",
+      "registration_url": "https://atlantkommitten.se/national-swedish-policygames-2026/",
+      "first_seen_at": "2026-12-21T12:32:24.276341Z",
+      "source": "yata"
+    },
+    {
       "id": "5d5bbb566c34cd85",
       "title": "”Investera som Proffsen” med Arne ”Kavastu” Talving – ”Hitta Börsens Vinnare” på Hotell Anglais, Stureplan 18 december!",
       "organizer": "Financial Stockholm",
@@ -645,6 +660,81 @@
       "registration_url": "https://financialstockholm.com/investera-som-proffsen-pa-hotell-anglais-stureplan-18-augusti/",
       "first_seen_at": "2026-12-21T09:00:29.647370Z",
       "source": "financialstockholm"
+    },
+    {
+      "id": "299098492ad06cde",
+      "title": "Webbinarium – Finlands och Sveriges väg in i NATO",
+      "organizer": "YATA / Atlantkommittén",
+      "category": "Försvar",
+      "date": "2022-04-21",
+      "start_time": "17:30",
+      "end_time": null,
+      "time_slot": "Kväll",
+      "location": "Digitalt",
+      "access_note": "Öppet för alla",
+      "registration_url": "https://atlantkommitten.se/webinarium-finlands-och-sveriges-vag-in-i-nato/",
+      "first_seen_at": "2026-12-21T12:32:24.276341Z",
+      "source": "yata"
+    },
+    {
+      "id": "e946f80ab329da97",
+      "title": "Webbinarium: Erdogans Turkiet: utmaning och dilemma för EU, USA och NATO",
+      "organizer": "YATA / Atlantkommittén",
+      "category": "Försvar",
+      "date": "2021-04-07",
+      "start_time": "18:00",
+      "end_time": "19:00",
+      "time_slot": "Kväll",
+      "location": "Digitalt",
+      "access_note": "Öppet för alla",
+      "registration_url": "https://atlantkommitten.se/webbinarium-erdogans-turkiet-utmaning-och-dilemma-for-eu-usa-och-nato/",
+      "first_seen_at": "2026-12-21T12:32:24.276341Z",
+      "source": "yata"
+    },
+    {
+      "id": "3dd0a9fbd1889863",
+      "title": "Webbinarium: Sveriges roll i EU:s fördjupade försvars- och säkerhetsarbete",
+      "organizer": "YATA / Atlantkommittén",
+      "category": "Försvar",
+      "date": "2021-02-25",
+      "start_time": "16:00",
+      "end_time": "17:00",
+      "time_slot": "Kväll",
+      "location": "Digitalt",
+      "access_note": "Öppet för alla",
+      "registration_url": "https://atlantkommitten.se/webbinarium-sveriges-roll-i-eus-fordjupade-forsvars-och-sakerhetsarbete/",
+      "first_seen_at": "2026-12-21T12:32:24.276341Z",
+      "source": "yata"
+    },
+    {
+      "id": "ebb70c480e9108a3",
+      "title": "Webbinarium: Sveriges ordförandeskap i OSSE",
+      "organizer": "YATA / Atlantkommittén",
+      "category": "Försvar",
+      "date": "2021-02-17",
+      "start_time": "17:00",
+      "end_time": "18:00",
+      "time_slot": "Kväll",
+      "location": "Digitalt",
+      "access_note": "Öppet för alla",
+      "registration_url": "https://atlantkommitten.se/webbinarium-sveriges-ordforandeskap-i-osse/",
+      "first_seen_at": "2026-12-21T12:32:24.276341Z",
+      "source": "yata"
+    },
+    {
+      "id": "46cd27b125cf29ae",
+      "title": "Video: Webbkonferens ”Säkerheten i Östersjöområdet – Sveriges roll och ansvar”",
+      "organizer": "YATA / Atlantkommittén",
+      "category": "Försvar",
+      "date": "2021-02-03",
+      "start_time": null,
+      "end_time": null,
+      "time_slot": "Övrigt",
+      "location": "Digitalt",
+      "access_note": "Öppet för alla",
+      "registration_url": "https://atlantkommitten.se/video-webbkonferens-sakerheten-i-ostersjoomradet-sveriges-roll-och-ansvar/",
+      "first_seen_at": "2026-12-21T12:32:24.276341Z",
+      "source": "yata"
     }
   ]
 }

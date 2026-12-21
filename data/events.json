@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T09:00:29.647370Z",
+  "last_updated": "2026-12-21T12:32:24.276341Z",
   "today": "2026-12-21",
   "total_upcoming": 8,
   "sources": {
@@ -11,7 +11,7 @@
       "fetched_total": 0,
       "upcoming_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T09:00:29.647370Z"
+      "checked_at": "2026-12-21T12:32:24.276341Z"
     },
     "financialstockholm": {
       "organizer": "Financial Stockholm",
@@ -21,7 +21,7 @@
       "fetched_total": 6,
       "upcoming_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T09:00:29.647370Z"
+      "checked_at": "2026-12-21T12:32:24.276341Z"
     },
     "shof": {
       "organizer": "Swedish House of Finance",
@@ -31,7 +31,7 @@
       "fetched_total": 4,
       "upcoming_count": 4,
       "error": null,
-      "checked_at": "2026-12-21T09:00:29.647370Z"
+      "checked_at": "2026-12-21T12:32:24.276341Z"
     },
     "kthfs": {
       "organizer": "KTH Finance Society",
@@ -41,7 +41,7 @@
       "fetched_total": 25,
       "upcoming_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T09:00:29.647370Z"
+      "checked_at": "2026-12-21T12:32:24.276341Z"
     },
     "ui": {
       "organizer": "UI",
@@ -51,7 +51,7 @@
       "fetched_total": 2,
       "upcoming_count": 2,
       "error": null,
-      "checked_at": "2026-12-21T09:00:29.647370Z"
+      "checked_at": "2026-12-21T12:32:24.276341Z"
     },
     "folkochforsvar": {
       "organizer": "Folk och Försvar",
@@ -61,7 +61,7 @@
       "fetched_total": 8,
       "upcoming_count": 2,
       "error": null,
-      "checked_at": "2026-12-21T09:00:29.647370Z"
+      "checked_at": "2026-12-21T12:32:24.276341Z"
     },
     "aos": {
       "organizer": "AOS",
@@ -71,7 +71,17 @@
       "fetched_total": 6,
       "upcoming_count": 0,
       "error": null,
-      "checked_at": "2026-12-21T09:00:29.647370Z"
+      "checked_at": "2026-12-21T12:32:24.276341Z"
+    },
+    "yata": {
+      "organizer": "YATA / Atlantkommittén",
+      "category": "Försvar",
+      "url": "https://atlantkommitten.se/evenemang/",
+      "status": "ok",
+      "fetched_total": 6,
+      "upcoming_count": 0,
+      "error": null,
+      "checked_at": "2026-12-21T12:32:24.276341Z"
     }
   },
   "events": [
