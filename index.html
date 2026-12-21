@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eventbevakare – Finans, Försvar &amp; Flyg (Stockholm)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <!-- Statusrad högst upp -->
+    <div class="status-bar" id="status-bar" aria-live="polite">
+      <div class="status-bar__inner">
+        <div class="status-bar__updated" id="last-updated">
+          Laddar status…
+        </div>
+        <div class="status-bar__sources" id="source-pills"></div>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="header__top">
+        <div>
+          <p class="header__eyebrow">Stockholm &amp; Digitalt</p>
+          <h1 class="header__title">Eventbevakare</h1>
+          <p class="header__subtitle">
+            Kommande lunch- och kvällsevenemang inom <strong>Finans</strong>, <strong>Försvar</strong> och <strong>Flyg</strong>.
+          </p>
+        </div>
+        <div class="header__summary" id="event-counter" aria-live="polite"></div>
+      </div>
+    </header>
+
+    <!-- Filterpanel -->
+    <section class="filters" aria-label="Filtrera evenemang">
+      <div class="filter-row">
+        <div class="filter-group">
+          <span class="filter-label">Kategori</span>
+          <div class="pill-group" id="category-filters" role="group" aria-label="Kategori">
+            <button type="button" class="pill is-active" data-category="Alla">Alla</button>
+            <button type="button" class="pill" data-category="Finans">Finans</button>
+            <button type="button" class="pill" data-category="Försvar">Försvar</button>
+            <button type="button" class="pill" data-category="Flyg">Flyg</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Tid på dygnet</span>
+          <div class="pill-group" id="timeslot-filters" role="group" aria-label="Tid på dygnet">
+            <button type="button" class="pill is-active" data-timeslot="Alla">Alla</button>
+            <button type="button" class="pill" data-timeslot="Lunch">Lunch</button>
+            <button type="button" class="pill" data-timeslot="Kväll">Kväll</button>
+            <button type="button" class="pill" data-timeslot="Övrigt">Övrigt</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row filter-row--secondary">
+        <div class="filter-group">
+          <span class="filter-label">Arrangör</span>
+          <div class="pill-group" id="organizer-filters" role="group" aria-label="Arrangör">
+            <button type="button" class="pill is-active" data-organizer="Alla">Alla</button>
+          </div>
+        </div>
+
+        <div class="filter-controls">
+          <label class="toggle" for="hide-restricted">
+            <input type="checkbox" id="hide-restricted" />
+            <span class="toggle__track" aria-hidden="true"></span>
+            <span class="toggle__text">Dölj begränsade event</span>
+          </label>
+
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Sök titel eller plats…"
+              aria-label="Sök evenemang"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kronologisk staplad lista -->
+    <main class="main" id="events-container">
+      <div class="loading-state">Hämtar evenemang…</div>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Uppdateras automatiskt måndag, onsdag och fredag kl. 08:00 CET.
+        Nya event markeras med <span class="badge badge--new">NY</span> under 3 dagar.
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
